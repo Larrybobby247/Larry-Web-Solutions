@@ -57,7 +57,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="pt-8 border-t border-gray-200 dark:border-dark-700 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p className="text-sm text-gray-500 dark:text-gray-400">&copy; 2026 Larry Web Solutions. All rights reserved.</p>
+          <p className="text-sm text-gray-500 dark:text-gray-400">&copy; 2026 Larry Web Solutions Ltd. All rights reserved.</p>
           <p className="text-sm text-gray-500 dark:text-gray-400">Crafted with passion in Ibadan, Nigeria</p>
         </div>
       </div>
